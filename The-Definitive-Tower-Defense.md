@@ -30,7 +30,6 @@ Aunque quedan cosas por pulir, tenemos una buena base construida, no és dífici
 
 Algunas imagenes sobre el diseño del proyecto
 
-***
 Diseño del primer nivel
 [![Captura3.png](https://i.postimg.cc/PqMgM0jP/Captura3.png)](https://postimg.cc/DW8pvjmT)
 ***
