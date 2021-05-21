@@ -24,6 +24,24 @@ The Definitive Tower Defense tiene tres escenas principales, la primera es el Me
 
 Aunque quedan cosas por pulir, tenemos una buena base construida, no és díficil expandir el juego desde el punto en el que nos encontramos, solo deberiamos crear nuevos niveles y añadirlos al mapa, nuevos enemigos y nuevos defensivos. Con la experiencia que hemos adquirido haciendo el juego podriamos arreglar ciertos aspectos para que quede una idea mucho más unificada.
 
+***
+
+## Imagenes del proyecto
+
+Algunas imagenes sobre el diseño del proyecto
+
+***
+Diseño del primer nivel
+[![Captura3.png](https://i.postimg.cc/PqMgM0jP/Captura3.png)](https://postimg.cc/DW8pvjmT)
+***
+Agua con animación que se genera de forma aleatoria
+[![aguitas.png](https://i.postimg.cc/RFs2kfqm/aguitas.png)](https://postimg.cc/vgnP94W2)
+***
+Gráfico PBR que genera el agua
+[![PBR.png](https://i.postimg.cc/ZqycbdfZ/PBR.png)](https://postimg.cc/5Hbvp6dk)
+
+***
+
 ## Como compilar el proyecto
 
 Para compilar el proyecto solo hay que abrir la carpeta del proyecto desde UnityHub, una vez abierta en el menu File>Build Settings, añadimos todas las escenas (las arrastramos desde las carpetas de abajo, en la carpeta escenas) de manera que el Main Menu quede el primero y luego todas las demás y clicamos a Build, escogemos la ruta y cuando acabe de buildear se ejecutará solo.
