@@ -17,7 +17,7 @@ Hemos decidido utilizar un sistema de paneles con las siguientes columnas:
 
 Este ha sido nuestro panel inicial:
 
-![Panel1](https://postimg.cc/MMrWcrmm)
+[![Captura.png](https://i.postimg.cc/5yfjRhHT/Captura.png)](https://postimg.cc/MMrWcrmm)
 
 Y así ha quedado
 
