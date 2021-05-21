@@ -17,7 +17,7 @@ Hemos decidido utilizar un sistema de paneles con las siguientes columnas:
 
 Este ha sido nuestro panel inicial:
 
-![](https://ibb.co/bsbF3QT)
+![Panel1](https://postimg.cc/MMrWcrmm)
 
 Y así ha quedado
 
