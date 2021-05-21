@@ -19,6 +19,6 @@ Este ha sido nuestro panel inicial:
 
 [![Captura.png](https://i.postimg.cc/5yfjRhHT/Captura.png)](https://postimg.cc/MMrWcrmm)
 
-Y así ha quedado
+Panel el dia final del proyecto:
 
-![](https://ibb.co/WnSmjr8)
+[![Captura2.png](https://i.postimg.cc/bNWpDXyP/Captura2.png)](https://postimg.cc/BXTdkVP7)
