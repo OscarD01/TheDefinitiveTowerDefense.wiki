@@ -24,3 +24,15 @@ The Definitive Tower Defense tiene tres escenas principales, la primera es el Me
 
 Aunque quedan cosas por pulir, tenemos una buena base construida, no és díficil expandir el juego desde el punto en el que nos encontramos, solo deberiamos crear nuevos niveles y añadirlos al mapa, nuevos enemigos y nuevos defensivos. Con la experiencia que hemos adquirido haciendo el juego podriamos arreglar ciertos aspectos para que quede una idea mucho más unificada.
 
+## Como compilar el proyecto
+
+Para compilar el proyecto solo hay que abrir la carpeta del proyecto desde UnityHub, una vez abierta en el menu File>Build Settings, añadimos todas las escenas (las arrastramos desde las carpetas de abajo, en la carpeta escenas) de manera que el Main Menu quede el primero y luego todas las demás y clicamos a Build, escogemos la ruta y cuando acabe de buildear se ejecutará solo.
+
+Cosas importantes a mencionar para compilar el proyecto:
+
+Si algunas texturas o modelos se ven de color rosa completamente, hay que descargar el paquete Universal RP desde el package manager de Unity y hacer click en Edit>Render Pipeline>Universal Render Pipeline>Upgrade Project Materials
+
+
+
+
+
