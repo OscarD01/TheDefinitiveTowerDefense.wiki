@@ -5,16 +5,20 @@
 
 The Definitive Tower Defense és un proyecto que se nos ocurrio durante el módulo de desarrollo de videojuegos este curso, nuestra idea fue crear un Juego con el motor Unity 3D, concretamente un Tower Defense. Un Tower Defense és un género de juegos de estrategia que consiste en defender un objetivo de unos enemigos que pasan por un camino establecido colocando distintos tipos de estructuras defensivas como torretas y cañones.
 
+***
 
 ## Descripción del juego
 
 The Definitive Tower Defense tiene tres escenas principales, la primera es el Menu Principal, desde el que podemos acceder al juego, salir de este, o tocar la configuración básica como la resolución, el volumen y la pantalla completa. La segunda es un mapa en el que tenemos varias islas, cada una de estas seleccionable para entrar en su nivel donde llegaríamos a la tercera escena principal, el nivel. El nivel és la parte en la que interactuamos con el juego, estamos en una isla y podemos colocar defensivos en unos nodos (unos circulos verdes) para evitar que nuestros enemigos lleguen a su objetivo.
 
+***
 
 ## Tecnologias Usadas
 
 * Unity 3D - Unity3D és el motor en el que hemos hecho el juego, este nos da acceso a prácticamente todo lo necesario para construirlo.
 * Photoshop - Hemos utilizado Photoshop para crear texturas básicas y retocar algunas imágenes.
+
+***
 
 ## El Futuro de The Definitive Tower Defense
 
